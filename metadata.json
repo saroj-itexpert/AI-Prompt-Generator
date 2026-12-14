@@ -1,0 +1,6 @@
+{
+  "name": "PromptForge",
+  "description": "Offline-first AI App Prompt Generator that transforms concise app ideas like UPI Expense Manager into comprehensive single-paragraph production engineering prompts with local Room history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
